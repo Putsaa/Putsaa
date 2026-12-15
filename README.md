@@ -58,3 +58,7 @@
 
 </div>
 
+<br><br>
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=Putsaa&label=PROFILE+VIEWS&color=C41E3A&style=for-the-badge" alt="Profile Views" />
+</p>
